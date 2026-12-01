@@ -1,0 +1,598 @@
+{
+  "title": "Sweet Caroline",
+  "composer": "Neil Diamond",
+  "source_instrument": "Voice and piano",
+  "measures": "8-15",
+  "melody": [
+    {
+      "measure": 8,
+      "offset": 30.0,
+      "duration": 0.75,
+      "pitch": "C#4"
+    },
+    {
+      "measure": 8,
+      "offset": 30.75,
+      "duration": 0.25,
+      "pitch": "D4"
+    },
+    {
+      "measure": 8,
+      "offset": 31.0,
+      "duration": 0.75,
+      "pitch": "E4"
+    },
+    {
+      "measure": 8,
+      "offset": 31.75,
+      "duration": 0.25,
+      "pitch": "E4"
+    },
+    {
+      "measure": 9,
+      "offset": 32.0,
+      "duration": 1.0,
+      "pitch": "E4"
+    },
+    {
+      "measure": 10,
+      "offset": 38.0,
+      "duration": 0.6666666666666666,
+      "pitch": "B3"
+    },
+    {
+      "measure": 10,
+      "offset": 38.666666666666664,
+      "duration": 0.6666666666666666,
+      "pitch": "C#4"
+    },
+    {
+      "measure": 10,
+      "offset": 39.333333333333336,
+      "duration": 0.6666666666666666,
+      "pitch": "D4"
+    },
+    {
+      "measure": 11,
+      "offset": 40.0,
+      "duration": 1.0,
+      "pitch": "D4"
+    },
+    {
+      "measure": 11,
+      "offset": 41.0,
+      "duration": 0.5,
+      "pitch": "D4"
+    },
+    {
+      "measure": 11,
+      "offset": 41.5,
+      "duration": 0.5,
+      "pitch": "C#4"
+    },
+    {
+      "measure": 11,
+      "offset": 42.0,
+      "duration": 1.0,
+      "pitch": "C#4"
+    },
+    {
+      "measure": 11,
+      "offset": 43.0,
+      "duration": 1.0,
+      "pitch": "B3"
+    },
+    {
+      "measure": 12,
+      "offset": 46.0,
+      "duration": 0.6666666666666666,
+      "pitch": "A3"
+    },
+    {
+      "measure": 12,
+      "offset": 46.666666666666664,
+      "duration": 0.6666666666666666,
+      "pitch": "B3"
+    },
+    {
+      "measure": 12,
+      "offset": 47.333333333333336,
+      "duration": 0.6666666666666666,
+      "pitch": "C#4"
+    },
+    {
+      "measure": 13,
+      "offset": 48.0,
+      "duration": 1.0,
+      "pitch": "C#4"
+    },
+    {
+      "measure": 13,
+      "offset": 49.0,
+      "duration": 1.0,
+      "pitch": "C#4"
+    },
+    {
+      "measure": 13,
+      "offset": 50.0,
+      "duration": 1.0,
+      "pitch": "B3"
+    },
+    {
+      "measure": 13,
+      "offset": 51.0,
+      "duration": 1.0,
+      "pitch": "A3"
+    },
+    {
+      "measure": 14,
+      "offset": 52.0,
+      "duration": 3.0,
+      "pitch": "E3"
+    }
+  ],
+  "accompaniment": [
+    {
+      "measure": 8,
+      "offset": 28.0,
+      "duration": 1.0,
+      "pitch": [
+        "E4",
+        "A4",
+        "C#5"
+      ]
+    },
+    {
+      "measure": 8,
+      "offset": 29.0,
+      "duration": 1.0,
+      "pitch": [
+        "E4",
+        "A4",
+        "C#5"
+      ]
+    },
+    {
+      "measure": 8,
+      "offset": 30.0,
+      "duration": 0.75,
+      "pitch": "C#4"
+    },
+    {
+      "measure": 8,
+      "offset": 30.75,
+      "duration": 0.25,
+      "pitch": "D4"
+    },
+    {
+      "measure": 8,
+      "offset": 31.0,
+      "duration": 0.75,
+      "pitch": "E4"
+    },
+    {
+      "measure": 8,
+      "offset": 31.75,
+      "duration": 0.25,
+      "pitch": "E4"
+    },
+    {
+      "measure": 9,
+      "offset": 32.0,
+      "duration": 3.0,
+      "pitch": "E4"
+    },
+    {
+      "measure": 10,
+      "offset": 36.0,
+      "duration": 1.0,
+      "pitch": [
+        "F#4",
+        "A4",
+        "D5"
+      ]
+    },
+    {
+      "measure": 10,
+      "offset": 37.0,
+      "duration": 1.0,
+      "pitch": [
+        "F#4",
+        "A4",
+        "D5"
+      ]
+    },
+    {
+      "measure": 10,
+      "offset": 38.0,
+      "duration": 0.6666666666666666,
+      "pitch": "B3"
+    },
+    {
+      "measure": 10,
+      "offset": 38.666666666666664,
+      "duration": 0.6666666666666666,
+      "pitch": "C#4"
+    },
+    {
+      "measure": 10,
+      "offset": 39.333333333333336,
+      "duration": 0.6666666666666666,
+      "pitch": "D4"
+    },
+    {
+      "measure": 11,
+      "offset": 40.0,
+      "duration": 1.0,
+      "pitch": "D4"
+    },
+    {
+      "measure": 11,
+      "offset": 41.0,
+      "duration": 0.5,
+      "pitch": "D4"
+    },
+    {
+      "measure": 11,
+      "offset": 41.5,
+      "duration": 0.5,
+      "pitch": "C#4"
+    },
+    {
+      "measure": 11,
+      "offset": 42.0,
+      "duration": 1.0,
+      "pitch": "C#4"
+    },
+    {
+      "measure": 11,
+      "offset": 43.0,
+      "duration": 1.0,
+      "pitch": "B3"
+    },
+    {
+      "measure": 12,
+      "offset": 44.0,
+      "duration": 1.0,
+      "pitch": [
+        "E4",
+        "A4",
+        "C#5"
+      ]
+    },
+    {
+      "measure": 12,
+      "offset": 45.0,
+      "duration": 1.0,
+      "pitch": [
+        "E4",
+        "A4",
+        "C#5"
+      ]
+    },
+    {
+      "measure": 12,
+      "offset": 46.0,
+      "duration": 0.6666666666666666,
+      "pitch": "A3"
+    },
+    {
+      "measure": 12,
+      "offset": 46.666666666666664,
+      "duration": 0.6666666666666666,
+      "pitch": "B3"
+    },
+    {
+      "measure": 12,
+      "offset": 47.333333333333336,
+      "duration": 0.6666666666666666,
+      "pitch": "C#4"
+    },
+    {
+      "measure": 13,
+      "offset": 48.0,
+      "duration": 1.0,
+      "pitch": "C#4"
+    },
+    {
+      "measure": 13,
+      "offset": 49.0,
+      "duration": 1.0,
+      "pitch": "C#4"
+    },
+    {
+      "measure": 13,
+      "offset": 50.0,
+      "duration": 1.0,
+      "pitch": "B3"
+    },
+    {
+      "measure": 13,
+      "offset": 51.0,
+      "duration": 1.0,
+      "pitch": "A3"
+    },
+    {
+      "measure": 14,
+      "offset": 52.0,
+      "duration": 4.0,
+      "pitch": [
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "measure": 15,
+      "offset": 56.0,
+      "duration": 4.0,
+      "pitch": [
+        "E3",
+        "E4"
+      ]
+    },
+    {
+      "measure": 8,
+      "offset": 28.0,
+      "duration": 1.0,
+      "pitch": [
+        "A2",
+        "E3"
+      ]
+    },
+    {
+      "measure": 8,
+      "offset": 29.0,
+      "duration": 1.0,
+      "pitch": [
+        "A2",
+        "E3"
+      ]
+    },
+    {
+      "measure": 8,
+      "offset": 30.0,
+      "duration": 1.0,
+      "pitch": [
+        "A2",
+        "E3"
+      ]
+    },
+    {
+      "measure": 8,
+      "offset": 31.0,
+      "duration": 1.0,
+      "pitch": [
+        "A2",
+        "E3"
+      ]
+    },
+    {
+      "measure": 9,
+      "offset": 32.0,
+      "duration": 1.0,
+      "pitch": [
+        "A2",
+        "E3"
+      ]
+    },
+    {
+      "measure": 9,
+      "offset": 33.0,
+      "duration": 1.0,
+      "pitch": [
+        "A2",
+        "E3"
+      ]
+    },
+    {
+      "measure": 9,
+      "offset": 34.0,
+      "duration": 1.0,
+      "pitch": [
+        "A2",
+        "E3"
+      ]
+    },
+    {
+      "measure": 9,
+      "offset": 35.0,
+      "duration": 1.0,
+      "pitch": [
+        "A2",
+        "E3"
+      ]
+    },
+    {
+      "measure": 10,
+      "offset": 36.0,
+      "duration": 1.0,
+      "pitch": [
+        "D3",
+        "A3"
+      ]
+    },
+    {
+      "measure": 10,
+      "offset": 37.0,
+      "duration": 1.0,
+      "pitch": [
+        "D3",
+        "A3"
+      ]
+    },
+    {
+      "measure": 10,
+      "offset": 38.0,
+      "duration": 1.0,
+      "pitch": [
+        "D3",
+        "A3"
+      ]
+    },
+    {
+      "measure": 10,
+      "offset": 39.0,
+      "duration": 1.0,
+      "pitch": [
+        "D3",
+        "A3"
+      ]
+    },
+    {
+      "measure": 11,
+      "offset": 40.0,
+      "duration": 1.0,
+      "pitch": [
+        "D3",
+        "A3"
+      ]
+    },
+    {
+      "measure": 11,
+      "offset": 41.0,
+      "duration": 1.0,
+      "pitch": [
+        "D3",
+        "A3"
+      ]
+    },
+    {
+      "measure": 11,
+      "offset": 42.0,
+      "duration": 1.0,
+      "pitch": [
+        "D3",
+        "A3"
+      ]
+    },
+    {
+      "measure": 11,
+      "offset": 43.0,
+      "duration": 1.0,
+      "pitch": [
+        "D3",
+        "A3"
+      ]
+    },
+    {
+      "measure": 12,
+      "offset": 44.0,
+      "duration": 1.0,
+      "pitch": [
+        "A2",
+        "E3"
+      ]
+    },
+    {
+      "measure": 12,
+      "offset": 45.0,
+      "duration": 1.0,
+      "pitch": [
+        "A2",
+        "E3"
+      ]
+    },
+    {
+      "measure": 12,
+      "offset": 46.0,
+      "duration": 1.0,
+      "pitch": [
+        "A2",
+        "E3"
+      ]
+    },
+    {
+      "measure": 12,
+      "offset": 47.0,
+      "duration": 1.0,
+      "pitch": [
+        "A2",
+        "E3"
+      ]
+    },
+    {
+      "measure": 13,
+      "offset": 48.0,
+      "duration": 1.0,
+      "pitch": [
+        "A2",
+        "E3"
+      ]
+    },
+    {
+      "measure": 13,
+      "offset": 49.0,
+      "duration": 1.0,
+      "pitch": [
+        "A2",
+        "E3"
+      ]
+    },
+    {
+      "measure": 13,
+      "offset": 50.0,
+      "duration": 1.0,
+      "pitch": [
+        "A2",
+        "E3"
+      ]
+    },
+    {
+      "measure": 13,
+      "offset": 51.0,
+      "duration": 1.0,
+      "pitch": [
+        "A2",
+        "E3"
+      ]
+    },
+    {
+      "measure": 14,
+      "offset": 52.0,
+      "duration": 1.0,
+      "pitch": "E2"
+    },
+    {
+      "measure": 14,
+      "offset": 53.0,
+      "duration": 1.0,
+      "pitch": "E2"
+    },
+    {
+      "measure": 14,
+      "offset": 54.0,
+      "duration": 1.0,
+      "pitch": "E2"
+    },
+    {
+      "measure": 14,
+      "offset": 55.0,
+      "duration": 1.0,
+      "pitch": "E2"
+    },
+    {
+      "measure": 15,
+      "offset": 56.0,
+      "duration": 1.0,
+      "pitch": "E2"
+    },
+    {
+      "measure": 15,
+      "offset": 57.0,
+      "duration": 1.0,
+      "pitch": "E2"
+    },
+    {
+      "measure": 15,
+      "offset": 58.0,
+      "duration": 1.0,
+      "pitch": "E2"
+    },
+    {
+      "measure": 15,
+      "offset": 59.0,
+      "duration": 1.0,
+      "pitch": "E2"
+    }
+  ]
+}

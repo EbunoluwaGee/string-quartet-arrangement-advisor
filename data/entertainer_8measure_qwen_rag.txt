@@ -1,0 +1,31 @@
+### Section 1: Violin I
+
+**Role:** Lead melodic line  
+**Source Material:** Original melody  
+**Register:** Middle Register (C4 - G5)  
+**Articulation:** Staccato  
+**Reason:** The melody is simple yet memorable, ideal for leading the quartet with clear articulation.
+
+### Section 2: Violin II
+
+**Role:** Supporting lead melodic line  
+**Source Material:** Melody  
+**Register:** Middle Register (C4 - G5)  
+**Articulation:** Legato  
+**Reason:** The melody is complex but still legato, providing a strong foundation for the supporting lines.
+
+### Section 3: Viola
+
+**Role:** Harmonic support  
+**Source Material:** Harmony  
+**Register:** Lower Register (C3 - F3)  
+**Articulation:** Legato  
+**Reason:** The lower register provides essential harmonic support, ensuring stability and continuity within the quartet.
+
+### Section 4: Cello
+
+**Role:** Rhythmic and dynamic support  
+**Source Material:** Rhythm and dynamics  
+**Register:** Upper Register (G3 - B3)  
+**Articulation:** Staccato  
+**Reason:** The upper register offers rhythmic flexibility and dynamic contrast, enhancing overall performance intensity.

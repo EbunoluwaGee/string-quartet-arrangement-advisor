@@ -1,0 +1,24 @@
+{
+  "query": "\nRetrieve guidance for arranging Beethoven's Für Elise\nfrom a piano excerpt into a string quartet.\n\nFocus on:\n- Instrument roles and practical ranges\n- Preserving the original melody\n- Distributing accompaniment and harmony\n- String articulation and techniques\n- Voice leading and musical texture\n",
+  "top_k": 3,
+  "results": [
+    {
+      "source": "07_piano_transcription_and_popular_music_arrangement.txt",
+      "chunk_id": 15,
+      "similarity": 0.7976593229571963,
+      "text": "Step 4 — Identify the intended effect\nFor piano material, ask what the piano writing is achieving: melody, resonance, rhythmic drive, harmonic support, repeated pattern, accent, or continuous arpeggiation. These labels should be supported by the passage.\n\nStep 5 — Decide what to retain, extract, extend, or rework\nPreserve the musical identity of the passage while recognising that piano-specific gestures may need redistribution or redesign for strings. Do not change notes or rhythms without explaining the proposed change.\n\nStep 6 — Propose quartet roles\nGive separate, actionable recommendations for first violin, second violin, viola, and cello. A part may rest or share a role; all four instruments do not need to play continuously.\n\nStep 7 — Explain the reasoning and uncertainty\nFor each recommendation, state which source feature it responds to and why the proposed instrument or texture is suitable. Distinguish a direct observation from an arrangement suggestion."
+    },
+    {
+      "source": "07_piano_transcription_and_popular_music_arrangement.txt",
+      "chunk_id": 1,
+      "similarity": 0.7836243429669719,
+      "text": "1. Translation rather than literal copying\n\nOpen Music Theory presents piano transcription as a task of translation: the arranger should look beyond the piano's literal notes and ask what musical effect the piano writing is intended to create. The arranger then considers how that effect, or a comparable one, could be realised by a different instrumental group.\n\nThe chapter recommends close examination of the original and poses two central questions:\n- What effect is the piano writing trying to create, and how might that effect be achieved by the new ensemble?\n- What additional rhythms or parts might be extracted from the harmony, register, and accents?\n\nFor this project, this means that a piano note-for-note transfer to four string parts is not the default goal. The advisor should first identify the musical function of each passage and then recommend a quartet texture that serves that function.\n\nSource basis: Gotham, “Transcription from Piano,” Open Music Theory."
+    },
+    {
+      "source": "03_string_quartet_roles_and_instrumentation_expanded.txt",
+      "chunk_id": 3,
+      "similarity": 0.7786117566331413,
+      "text": "Practical synthesis for this project:\n- Identify the musical functions in the source before assigning instruments.\n- Decide which function should be prominent and which should support it.\n- Choose instruments and registers that can realise those functions.\n- Consider the combined result, not just whether each individual part is playable.\n- Do not merely copy the piano's right hand into violin I and its left hand into cello without considering how the material should be redistributed.\n\n2. THE FOUR PARTS OF A STANDARD STRING QUARTET\n\nKNILT identifies the most common string-quartet combination as two violins, one viola and one cello."
+    }
+  ]
+}

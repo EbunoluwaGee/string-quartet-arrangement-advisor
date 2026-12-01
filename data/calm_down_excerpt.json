@@ -1,0 +1,652 @@
+{
+  "title": "Calm Down",
+  "composer": "Rema",
+  "source_instrument": "Piano",
+  "measures": "1-8",
+  "melody": [
+    {
+      "measure": 1,
+      "offset": 0.0,
+      "duration": 0.5,
+      "pitch": "E4"
+    },
+    {
+      "measure": 1,
+      "offset": 0.5,
+      "duration": 0.75,
+      "pitch": "G#4"
+    },
+    {
+      "measure": 1,
+      "offset": 1.5,
+      "duration": 0.75,
+      "pitch": "G#4"
+    },
+    {
+      "measure": 1,
+      "offset": 2.5,
+      "duration": 0.75,
+      "pitch": "G#4"
+    },
+    {
+      "measure": 1,
+      "offset": 3.5,
+      "duration": 0.5,
+      "pitch": "G#4"
+    },
+    {
+      "measure": 2,
+      "offset": 4.0,
+      "duration": 0.25,
+      "pitch": "G#4"
+    },
+    {
+      "measure": 2,
+      "offset": 4.5,
+      "duration": 0.75,
+      "pitch": "G#4"
+    },
+    {
+      "measure": 2,
+      "offset": 5.5,
+      "duration": 0.75,
+      "pitch": "G#4"
+    },
+    {
+      "measure": 2,
+      "offset": 6.5,
+      "duration": 0.75,
+      "pitch": "F#4"
+    },
+    {
+      "measure": 2,
+      "offset": 7.5,
+      "duration": 0.5,
+      "pitch": "F#4"
+    },
+    {
+      "measure": 3,
+      "offset": 8.0,
+      "duration": 0.5,
+      "pitch": "B3"
+    },
+    {
+      "measure": 3,
+      "offset": 8.5,
+      "duration": 0.75,
+      "pitch": "D#4"
+    },
+    {
+      "measure": 3,
+      "offset": 9.5,
+      "duration": 0.75,
+      "pitch": "D#4"
+    },
+    {
+      "measure": 3,
+      "offset": 10.5,
+      "duration": 0.75,
+      "pitch": "D#4"
+    },
+    {
+      "measure": 3,
+      "offset": 11.5,
+      "duration": 0.5,
+      "pitch": "D#4"
+    },
+    {
+      "measure": 4,
+      "offset": 12.0,
+      "duration": 0.25,
+      "pitch": "D#4"
+    },
+    {
+      "measure": 4,
+      "offset": 12.25,
+      "duration": 0.25,
+      "pitch": "B3"
+    },
+    {
+      "measure": 4,
+      "offset": 12.5,
+      "duration": 0.75,
+      "pitch": "D#4"
+    },
+    {
+      "measure": 4,
+      "offset": 13.5,
+      "duration": 0.75,
+      "pitch": "D#4"
+    },
+    {
+      "measure": 4,
+      "offset": 14.5,
+      "duration": 0.75,
+      "pitch": "D#4"
+    },
+    {
+      "measure": 4,
+      "offset": 15.5,
+      "duration": 0.5,
+      "pitch": "D#4"
+    },
+    {
+      "measure": 5,
+      "offset": 16.0,
+      "duration": 0.5,
+      "pitch": "E4"
+    },
+    {
+      "measure": 5,
+      "offset": 16.5,
+      "duration": 0.75,
+      "pitch": "G#4"
+    },
+    {
+      "measure": 5,
+      "offset": 17.5,
+      "duration": 0.75,
+      "pitch": "G#4"
+    },
+    {
+      "measure": 5,
+      "offset": 18.5,
+      "duration": 0.75,
+      "pitch": "G#4"
+    },
+    {
+      "measure": 5,
+      "offset": 19.5,
+      "duration": 0.5,
+      "pitch": "G#4"
+    },
+    {
+      "measure": 6,
+      "offset": 20.0,
+      "duration": 0.25,
+      "pitch": "G#4"
+    },
+    {
+      "measure": 6,
+      "offset": 20.5,
+      "duration": 0.75,
+      "pitch": "G#4"
+    },
+    {
+      "measure": 6,
+      "offset": 21.5,
+      "duration": 0.75,
+      "pitch": "G#4"
+    },
+    {
+      "measure": 6,
+      "offset": 22.5,
+      "duration": 0.75,
+      "pitch": "F#4"
+    },
+    {
+      "measure": 6,
+      "offset": 23.5,
+      "duration": 0.5,
+      "pitch": "F#4"
+    },
+    {
+      "measure": 7,
+      "offset": 24.0,
+      "duration": 0.5,
+      "pitch": "B3"
+    },
+    {
+      "measure": 7,
+      "offset": 24.5,
+      "duration": 0.75,
+      "pitch": "D#4"
+    },
+    {
+      "measure": 7,
+      "offset": 25.5,
+      "duration": 0.75,
+      "pitch": "D#4"
+    },
+    {
+      "measure": 7,
+      "offset": 26.5,
+      "duration": 0.75,
+      "pitch": "D#4"
+    },
+    {
+      "measure": 7,
+      "offset": 27.5,
+      "duration": 0.5,
+      "pitch": "D#4"
+    },
+    {
+      "measure": 8,
+      "offset": 28.0,
+      "duration": 0.25,
+      "pitch": "D#4"
+    },
+    {
+      "measure": 8,
+      "offset": 28.25,
+      "duration": 0.25,
+      "pitch": "B3"
+    },
+    {
+      "measure": 8,
+      "offset": 28.5,
+      "duration": 0.75,
+      "pitch": "D#4"
+    },
+    {
+      "measure": 8,
+      "offset": 29.5,
+      "duration": 0.75,
+      "pitch": "D#4"
+    },
+    {
+      "measure": 8,
+      "offset": 30.5,
+      "duration": 0.5,
+      "pitch": "D#4"
+    },
+    {
+      "measure": 8,
+      "offset": 31.0,
+      "duration": 0.5,
+      "pitch": "B4"
+    },
+    {
+      "measure": 8,
+      "offset": 31.5,
+      "duration": 0.5,
+      "pitch": "A#4"
+    }
+  ],
+  "accompaniment": [
+    {
+      "measure": 1,
+      "offset": 0.0,
+      "duration": 0.5,
+      "pitch": "E3"
+    },
+    {
+      "measure": 1,
+      "offset": 0.5,
+      "duration": 0.5,
+      "pitch": "G#3"
+    },
+    {
+      "measure": 1,
+      "offset": 1.0,
+      "duration": 0.5,
+      "pitch": "E3"
+    },
+    {
+      "measure": 1,
+      "offset": 1.5,
+      "duration": 0.5,
+      "pitch": "G#3"
+    },
+    {
+      "measure": 1,
+      "offset": 2.0,
+      "duration": 0.5,
+      "pitch": "E3"
+    },
+    {
+      "measure": 1,
+      "offset": 2.5,
+      "duration": 0.5,
+      "pitch": "G#3"
+    },
+    {
+      "measure": 1,
+      "offset": 3.0,
+      "duration": 0.5,
+      "pitch": "E3"
+    },
+    {
+      "measure": 1,
+      "offset": 3.5,
+      "duration": 0.5,
+      "pitch": "G#3"
+    },
+    {
+      "measure": 2,
+      "offset": 4.0,
+      "duration": 0.5,
+      "pitch": "E3"
+    },
+    {
+      "measure": 2,
+      "offset": 4.5,
+      "duration": 0.5,
+      "pitch": "G#3"
+    },
+    {
+      "measure": 2,
+      "offset": 5.0,
+      "duration": 0.5,
+      "pitch": "E3"
+    },
+    {
+      "measure": 2,
+      "offset": 5.5,
+      "duration": 0.5,
+      "pitch": "G#3"
+    },
+    {
+      "measure": 2,
+      "offset": 6.0,
+      "duration": 0.5,
+      "pitch": "E3"
+    },
+    {
+      "measure": 2,
+      "offset": 6.5,
+      "duration": 0.5,
+      "pitch": "G#3"
+    },
+    {
+      "measure": 2,
+      "offset": 7.0,
+      "duration": 0.5,
+      "pitch": "E3"
+    },
+    {
+      "measure": 2,
+      "offset": 7.5,
+      "duration": 0.5,
+      "pitch": "G#3"
+    },
+    {
+      "measure": 3,
+      "offset": 8.0,
+      "duration": 0.5,
+      "pitch": "B2"
+    },
+    {
+      "measure": 3,
+      "offset": 8.5,
+      "duration": 0.5,
+      "pitch": "D#3"
+    },
+    {
+      "measure": 3,
+      "offset": 9.0,
+      "duration": 0.5,
+      "pitch": "B2"
+    },
+    {
+      "measure": 3,
+      "offset": 9.5,
+      "duration": 0.5,
+      "pitch": "D#3"
+    },
+    {
+      "measure": 3,
+      "offset": 10.0,
+      "duration": 0.5,
+      "pitch": "B2"
+    },
+    {
+      "measure": 3,
+      "offset": 10.5,
+      "duration": 0.5,
+      "pitch": "D#3"
+    },
+    {
+      "measure": 3,
+      "offset": 11.0,
+      "duration": 0.5,
+      "pitch": "B2"
+    },
+    {
+      "measure": 3,
+      "offset": 11.5,
+      "duration": 0.5,
+      "pitch": "D#3"
+    },
+    {
+      "measure": 4,
+      "offset": 12.0,
+      "duration": 0.5,
+      "pitch": "B2"
+    },
+    {
+      "measure": 4,
+      "offset": 12.5,
+      "duration": 0.5,
+      "pitch": "D#3"
+    },
+    {
+      "measure": 4,
+      "offset": 13.0,
+      "duration": 0.5,
+      "pitch": "B2"
+    },
+    {
+      "measure": 4,
+      "offset": 13.5,
+      "duration": 0.5,
+      "pitch": "D#3"
+    },
+    {
+      "measure": 4,
+      "offset": 14.0,
+      "duration": 0.5,
+      "pitch": "B2"
+    },
+    {
+      "measure": 4,
+      "offset": 14.5,
+      "duration": 0.5,
+      "pitch": "D#3"
+    },
+    {
+      "measure": 4,
+      "offset": 15.0,
+      "duration": 0.5,
+      "pitch": "B2"
+    },
+    {
+      "measure": 4,
+      "offset": 15.5,
+      "duration": 0.5,
+      "pitch": "D#3"
+    },
+    {
+      "measure": 5,
+      "offset": 16.0,
+      "duration": 0.5,
+      "pitch": "E3"
+    },
+    {
+      "measure": 5,
+      "offset": 16.5,
+      "duration": 0.5,
+      "pitch": "G#3"
+    },
+    {
+      "measure": 5,
+      "offset": 17.0,
+      "duration": 0.5,
+      "pitch": "E3"
+    },
+    {
+      "measure": 5,
+      "offset": 17.5,
+      "duration": 0.5,
+      "pitch": "G#3"
+    },
+    {
+      "measure": 5,
+      "offset": 18.0,
+      "duration": 0.5,
+      "pitch": "E3"
+    },
+    {
+      "measure": 5,
+      "offset": 18.5,
+      "duration": 0.5,
+      "pitch": "G#3"
+    },
+    {
+      "measure": 5,
+      "offset": 19.0,
+      "duration": 0.5,
+      "pitch": "E3"
+    },
+    {
+      "measure": 5,
+      "offset": 19.5,
+      "duration": 0.5,
+      "pitch": "G#3"
+    },
+    {
+      "measure": 6,
+      "offset": 20.0,
+      "duration": 0.5,
+      "pitch": "E3"
+    },
+    {
+      "measure": 6,
+      "offset": 20.5,
+      "duration": 0.5,
+      "pitch": "G#3"
+    },
+    {
+      "measure": 6,
+      "offset": 21.0,
+      "duration": 0.5,
+      "pitch": "E3"
+    },
+    {
+      "measure": 6,
+      "offset": 21.5,
+      "duration": 0.5,
+      "pitch": "G#3"
+    },
+    {
+      "measure": 6,
+      "offset": 22.0,
+      "duration": 0.5,
+      "pitch": "E3"
+    },
+    {
+      "measure": 6,
+      "offset": 22.5,
+      "duration": 0.5,
+      "pitch": "G#3"
+    },
+    {
+      "measure": 6,
+      "offset": 23.0,
+      "duration": 0.5,
+      "pitch": "E3"
+    },
+    {
+      "measure": 6,
+      "offset": 23.5,
+      "duration": 0.5,
+      "pitch": "G#3"
+    },
+    {
+      "measure": 7,
+      "offset": 24.0,
+      "duration": 0.5,
+      "pitch": "B2"
+    },
+    {
+      "measure": 7,
+      "offset": 24.5,
+      "duration": 0.5,
+      "pitch": "D#3"
+    },
+    {
+      "measure": 7,
+      "offset": 25.0,
+      "duration": 0.5,
+      "pitch": "B2"
+    },
+    {
+      "measure": 7,
+      "offset": 25.5,
+      "duration": 0.5,
+      "pitch": "D#3"
+    },
+    {
+      "measure": 7,
+      "offset": 26.0,
+      "duration": 0.5,
+      "pitch": "B2"
+    },
+    {
+      "measure": 7,
+      "offset": 26.5,
+      "duration": 0.5,
+      "pitch": "D#3"
+    },
+    {
+      "measure": 7,
+      "offset": 27.0,
+      "duration": 0.5,
+      "pitch": "B2"
+    },
+    {
+      "measure": 7,
+      "offset": 27.5,
+      "duration": 0.5,
+      "pitch": "D#3"
+    },
+    {
+      "measure": 8,
+      "offset": 28.0,
+      "duration": 0.5,
+      "pitch": "B2"
+    },
+    {
+      "measure": 8,
+      "offset": 28.5,
+      "duration": 0.5,
+      "pitch": "D#3"
+    },
+    {
+      "measure": 8,
+      "offset": 29.0,
+      "duration": 0.5,
+      "pitch": "B2"
+    },
+    {
+      "measure": 8,
+      "offset": 29.5,
+      "duration": 0.5,
+      "pitch": "D#3"
+    },
+    {
+      "measure": 8,
+      "offset": 30.0,
+      "duration": 0.5,
+      "pitch": "B2"
+    },
+    {
+      "measure": 8,
+      "offset": 30.5,
+      "duration": 0.5,
+      "pitch": "D#3"
+    },
+    {
+      "measure": 8,
+      "offset": 31.0,
+      "duration": 0.5,
+      "pitch": "B2"
+    },
+    {
+      "measure": 8,
+      "offset": 31.5,
+      "duration": 0.5,
+      "pitch": "D#3"
+    }
+  ]
+}

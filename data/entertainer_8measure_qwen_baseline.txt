@@ -1,0 +1,31 @@
+```plaintext
+1. Violin I: 
+   Role: Lead melody
+   Source material: Measure 1 (D6 - A5)
+   Register: Middle register
+   Articulation: Staccato
+   Reason: The opening motif is played by the violin, setting up the main theme.
+
+2. Violin II: 
+   Role: Supporting melody
+   Source material: Measures 1-2 (D5 - E5)
+   Register: Lower middle register
+   Articulation: Legato
+   Reason: The lower part of the melody is played by the violins, providing harmonic support.
+
+3. Viola: 
+   Role: Harmonic foundation
+   Source material: Measure 2 (C5 - G4)
+   Register: Middle register
+   Articulation: Legato
+   Reason: The viols play the underlying chords that anchor the harmony.
+
+4. Cello: 
+   Role: Root note and bass line
+   Source material: Measure 4 (G4 - D5)
+   Register: Bass register
+   Articulation: Forte
+   Reason: The cello plays the root notes and provides the fundamental bass line.
+```
+
+This arrangement preserves the original melody while distributing the parts across the instruments according to their natural roles and registers.

@@ -1,0 +1,20 @@
+[
+  {
+    "source": "03_string_quartet_roles_and_instrumentation_expanded.txt",
+    "chunk_id": 0,
+    "similarity": 0.6184260578652345,
+    "text": "KNOWLEDGE DOCUMENT 03\nSTRING QUARTET ROLES AND INSTRUMENTATION\nRAG-Enhanced String Quartet Arrangement Advisor\nVersion: 1.0 | Prepared: November 2026\n\nPURPOSE\nThis document explains how musical material can be distributed among the four parts of a string quartet: first violin, second violin, viola and cello. It focuses on instrumentation decisions: which instrument plays which musical material, how the parts relate, and how the arrangement can preserve the musical identity of a source while making use of the quartet's four voices."
+  },
+  {
+    "source": "06_harmony_melody_and_phrasing_expanded.txt",
+    "chunk_id": 0,
+    "similarity": 0.614162565212172,
+    "text": "KNOWLEDGE DOCUMENT 06\nHARMONY, MELODY AND PHRASING\nRAG-Enhanced String Quartet Arrangement Advisor\nVersion: 1.0 | Prepared: November 2026\n\nPURPOSE\nThis document explains how melody, harmony and phrase structure interact, and how those relationships should guide a string-quartet arrangement. It is designed to help the advisor preserve the identity of a source passage while distributing its musical material across violin I, violin II, viola and cello.\n\nThe main source is Open Music Theory (OMT), particularly:\n- \u201cIntroduction to Harmony, Cadences, and Phrase Endings\u201d;\n- \u201cEmbellishing Tones\u201d;\n- \u201cMelody and Phrasing\u201d in the Popular Music section;\n- \u201cTexture in Pop Music\u201d;\n- \u201cIntroduction to Harmonic Schemas in Pop Music\u201d."
+  },
+  {
+    "source": "04_orchestration_and_musical_texture_expanded.txt",
+    "chunk_id": 0,
+    "similarity": 0.6097928640460812,
+    "text": "KNOWLEDGE DOCUMENT 04\nORCHESTRATION AND MUSICAL TEXTURE\nRAG-Enhanced String Quartet Arrangement Advisor\nVersion: 1.0 | Prepared: November 2026\n\nPURPOSE\nThis document develops practical guidance for shaping the combined sound of a string quartet. It focuses on:\n- the distinction between instrumentation and orchestration;\n- how register, timbre, articulation and sound-production methods affect ensemble colour;\n- how to distribute and space notes in chords;\n- how to manage balance, transparency and part movement;\n- how to create contrast through changes in scoring, texture and musical material.\n\nThis document draws on:\n1. Ertu\u011frul Sevsay, The Cambridge Guide to Orchestration (2013).\n2. Nikolay Rimsky-Korsakov, Principles of Orchestration (English translation by Edward Agate, edited by Maximilian Steinberg; 1922).\n3. Open Music Theory, \u201cCore Principles of Orchestration\u201d."
+  }
+]

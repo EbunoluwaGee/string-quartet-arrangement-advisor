@@ -28,35 +28,50 @@ EMBEDDING_FILE = os.path.join(
     "knowledge_base_minilm_embeddings.json"
 )
 
+EVIDENCE_FILE = os.path.join(
+    DATA_FOLDER,
+    "MASTER_EXPERIMENT_EVIDENCE_UPDATED.json"
+)
+
 # --------------------------------------------------
 # EXPERIMENT CONFIGURATION
 # --------------------------------------------------
 
 EXPERIMENTS = {
     "Für Elise": {
+        "key": "fur_elise",
         "excerpt": "fur_elise_excerpt.json",
         "baseline": "fur_elise_qwen_baseline.txt",
-        "rag": "fur_elise_qwen_rag.txt"
+        "rag": "fur_elise_qwen_rag.txt",
+        "manual": "fur_elise_qwen_manual_reference.txt"
     },
     "Minuet in G Major": {
+        "key": "minuet",
         "excerpt": "minuet_excerpt.json",
         "baseline": "minuet_qwen_baseline.txt",
-        "rag": "minuet_qwen_rag.txt"
+        "rag": "minuet_qwen_rag.txt",
+        "manual": "minuet_qwen_manual_reference.txt"
     },
     "The Entertainer (8 measures)": {
+        "key": "entertainer",
         "excerpt": None,
         "baseline": "entertainer_8measure_qwen_baseline.txt",
-        "rag": "entertainer_8measure_qwen_rag.txt"
+        "rag": "entertainer_8measure_qwen_rag.txt",
+        "manual": "entertainer_qwen_manual_reference.txt"
     },
     "Calm Down": {
+        "key": "calm_down",
         "excerpt": "calm_down_excerpt.json",
         "baseline": "calm_down_qwen_baseline.txt",
-        "rag": "calm_down_qwen_rag.txt"
+        "rag": "calm_down_qwen_rag.txt",
+        "manual": "calm_down_qwen_manual_reference.txt"
     },
     "Sweet Caroline": {
+        "key": "sweet_caroline",
         "excerpt": "sweet_caroline_excerpt.json",
         "baseline": "sweet_caroline_qwen_baseline.txt",
-        "rag": None
+        "rag": None,
+        "manual": "sweet_caroline_qwen_manual_reference.txt"
     }
 }
 
@@ -88,6 +103,28 @@ def load_json(filename):
 
     with open(path, "r", encoding="utf-8") as file:
         return json.load(file)
+
+
+# --------------------------------------------------
+# LOAD ARCHIVED EXPERIMENT RESPONSES
+# --------------------------------------------------
+
+@st.cache_data
+def load_evidence_archive():
+    with open(EVIDENCE_FILE, "r", encoding="utf-8") as file:
+        return json.load(file)
+
+
+def load_archived_response(experiment_key, filename):
+    archive = load_evidence_archive()
+
+    outputs = archive["experiments"][experiment_key]["outputs"]
+    response = outputs.get(filename)
+
+    if response:
+        return response.get("content")
+
+    return None
 
 
 # --------------------------------------------------
@@ -196,7 +233,7 @@ piece_name = st.selectbox(
 
 approach = st.radio(
     "Choose an approach",
-    ["Baseline", "RAG", "Compare both"],
+    ["Baseline", "Manual Reference", "RAG", "Compare all three"],
     horizontal=True
 )
 
@@ -252,11 +289,24 @@ else:
 st.divider()
 
 # --------------------------------------------------
-# DISPLAY MODEL RESPONSES
+# LOAD MODEL RESPONSES
 # --------------------------------------------------
 
 baseline_response = load_text(experiment["baseline"])
+
 rag_response = load_text(experiment["rag"])
+
+manual_response = load_archived_response(
+    experiment["key"],
+    experiment["manual"]
+)
+
+# Sweet Caroline's RAG response is stored in the archive.
+if not rag_response and piece_name == "Sweet Caroline":
+    rag_response = load_archived_response(
+        experiment["key"],
+        "sweet_caroline_qwen_rag.txt"
+    )
 
 
 def display_response(title, response):
@@ -270,11 +320,22 @@ def display_response(title, response):
         )
 
 
+# --------------------------------------------------
+# DISPLAY SELECTED EXPERIMENTAL CONDITION
+# --------------------------------------------------
+
 if approach == "Baseline":
 
     display_response(
         "Baseline model response",
         baseline_response
+    )
+
+elif approach == "Manual Reference":
+
+    display_response(
+        "Manual reference passage response",
+        manual_response
     )
 
 elif approach == "RAG":
@@ -284,23 +345,27 @@ elif approach == "RAG":
         rag_response
     )
 
-elif approach == "Compare both":
+elif approach == "Compare all three":
 
-    st.subheader("Baseline vs RAG comparison")
+    st.subheader("Experimental comparison")
 
-    col1, col2 = st.columns(2)
+    col1, col2, col3 = st.columns(3)
 
     with col1:
         display_response("Baseline", baseline_response)
 
     with col2:
+        display_response("Manual Reference", manual_response)
+
+    with col3:
         display_response("RAG", rag_response)
+
 
 # --------------------------------------------------
 # LIVE KNOWLEDGE RETRIEVAL
 # --------------------------------------------------
 
-if approach in ["RAG", "Compare both"]:
+if approach in ["RAG", "Compare all three"]:
 
     st.divider()
     st.subheader("Live knowledge retrieval")
@@ -370,6 +435,7 @@ if approach in ["RAG", "Compare both"]:
                     st.error(
                         f"Retrieval could not be completed: {error}"
                     )
+
 
 # --------------------------------------------------
 # APPLICATION FOOTER
